@@ -6,6 +6,36 @@
 body {
   background-color: #121212;
   color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.page-content,
+.post-content,
+article {
+  color: #e0e0e0;
+}
+
+h1, h2, h3, h4,
+.post-title,
+.page-heading {
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+.post-meta {
+  color: #a0a0a0;
+}
+
+p, ul, ol, blockquote {
+  margin-bottom: 1.15em;
+}
+
+blockquote {
+  color: #cccccc;
+  border-left: 3px solid #4dd0e1;
+  padding-left: 14px;
 }
 
 a {
@@ -19,4 +49,10 @@ a:visited {
 code, pre {
   background-color: #1e1e1e;
   color: #f0f0f0;
+}
+
+.site-header,
+.site-footer {
+  background-color: #181818;
+  border-color: #2c2c2c;
 }
