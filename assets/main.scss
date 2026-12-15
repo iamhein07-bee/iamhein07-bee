@@ -56,3 +56,11 @@ code, pre {
   background-color: #181818;
   border-color: #2c2c2c;
 }
+.post-content img,
+.page-content img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.2em 0;
+}
