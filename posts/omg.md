@@ -1,8 +1,8 @@
-ï»¿# OMG!
+# OMG!
 
 ![Image](/iamhein07-bee/images/clean_images/Gemini_Generated_Image_j105pij105pij105.jpeg)
 
-Figure: Generated image from AIÂ Â  Â Oh my god! A girl just text me.Just kidding, I don't have a girlfriend.
+Figure: Generated image from AI    Oh my god! A girl just text me.Just kidding, I don't have a girlfriend.
 
 Religion is like a stair to enlightenment.
 
@@ -12,7 +12,7 @@ I am part of god and you are also part of god and I think every conscious or eve
 
 
 
-Â Â  Â We are the universe experiencing itself.
+    We are the universe experiencing itself.
 
 We are one.
 
@@ -36,7 +36,7 @@ Figure: Illustration of God is every living
 
 
 
-Â Â  Â And also, I want to supplement that Space and Time are endlessly infinite from the humanity perspective, another illusion, that need to be free from.
+    And also, I want to supplement that Space and Time are endlessly infinite from the humanity perspective, another illusion, that need to be free from.
 
 The only way to free from those illusions are first the body then the second the self, the Observer.
 
@@ -55,7 +55,7 @@ No pleasure, no grief as Buddha said.
 
 "If you are looking for God, you will find yourself,
 
-Â  Â  If you are looking for yourself, you will find God."
+    If you are looking for yourself, you will find God."
 
 
 

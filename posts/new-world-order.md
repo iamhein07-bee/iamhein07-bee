@@ -1,4 +1,4 @@
-ï»¿# New World Order!
+# New World Order!
 
 ![Image](/iamhein07-bee/images/clean_images/images%20(1).jpeg)
 
@@ -42,7 +42,7 @@ David Icke said "There is no virus, it's a big lie.
 
 The symptoms are just common flu.
 
-The COVID-19Â pandemic was a hoax."
+The COVID-19 pandemic was a hoax."
 
 He also linked the pandemic to theories about 5G technology and a larger conspiracy by a global elite.
 
@@ -66,7 +66,7 @@ Or life will be a worst show, if I am Mr. Dumb or Mr. Dumber.
 
 AI cannot help me in this post.
 
-Maybe it is in early stage or still under government control.Â 
+Maybe it is in early stage or still under government control. 
 
 Follow David Icke:
 
@@ -75,7 +75,7 @@ davidicke.com
 
 
 
-Â Â  Â You can check Rose/Icke interviews on this Digital Freedom Platform by London Real website.
+    You can check Rose/Icke interviews on this Digital Freedom Platform by London Real website.
 
 Follow Freedom Platform:
 

@@ -1,4 +1,4 @@
-ï»¿# This Is How I Meditate
+# This Is How I Meditate
 
 ![Image](/iamhein07-bee/images/clean_images/Erling-haaland-strike-a-lotus-pose-after-scoring-a-goal.webp)
 
@@ -20,7 +20,7 @@ This is where meditation comes in.
 
 
 
-Meditation is a practice that involves focusing your mind to achieve a state of mental clarity and emotional calmness. It's a way to train your attention and awareness.Â 
+Meditation is a practice that involves focusing your mind to achieve a state of mental clarity and emotional calmness. It's a way to train your attention and awareness. 
 
 At its core, meditation is about paying attention to the present moment without judgment. 
 
@@ -46,7 +46,7 @@ Different techniques resonate with different people.
 
 5.Focus on Your Breath: Bring your attention to your breath. You don't need to change your breathing; simply observe the natural rhythm of your inhalations and exhalations. Notice the rise and fall of your chest or abdomen, or the sensation of the air passing in and out of your nostrils.
 
-6.Acknowledge Thoughts and Feelings: As you focus on your breath, you will notice thoughts, emotions, and sensations arising in your mind. This is perfectly normal. The goal is not to suppress these thoughts but to observe them without judgment. Simply acknowledge their presence and gently redirect your attention back to your breath. Think of your thoughts as clouds passing in the sky â€“ you observe them, but you don't need to get carried away by them.
+6.Acknowledge Thoughts and Feelings: As you focus on your breath, you will notice thoughts, emotions, and sensations arising in your mind. This is perfectly normal. The goal is not to suppress these thoughts but to observe them without judgment. Simply acknowledge their presence and gently redirect your attention back to your breath. Think of your thoughts as clouds passing in the sky – you observe them, but you don't need to get carried away by them.
 
 7.Be Patient and Kind to Yourself: Your mind will wander, and that's okay. Don't get frustrated with yourself. Each time you notice your mind has wandered, gently bring your focus back to your breath. This act of returning your attention is the practice of meditation.
 
@@ -54,7 +54,7 @@ Different techniques resonate with different people.
 
 9.End Gently: When you're ready to finish, don't jump up immediately. Take a few moments to notice how your body feels. Gently wiggle your fingers and toes, and slowly open your eyes.
 
-Â Â  Â In the morning after I waking up, I use mudra position and meditate for about an hour.
+    In the morning after I waking up, I use mudra position and meditate for about an hour.
 
 I meditate on my bed because I have a small room.
 

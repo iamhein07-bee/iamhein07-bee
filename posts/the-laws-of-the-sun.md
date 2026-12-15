@@ -1,4 +1,4 @@
-ï»¿# The Laws Of The Sun
+# The Laws Of The Sun
 
 ![Image](/iamhein07-bee/images/clean_images/A7405-1738653047.1531741837.jpg)
 
@@ -6,11 +6,11 @@
 
 
 
-Â Â  Figure: The laws of the sun movie poster
+   Figure: The laws of the sun movie poster
 
 
 
-Â Â  Â I am a big Japanese animation fan.
+    I am a big Japanese animation fan.
 
 
 
@@ -63,7 +63,7 @@ The works of Ryuho Okawa and Happy Science
 
 
 
-Â Â  Â There are other Laws of the sun series written by Ryuho Okawa.
+    There are other Laws of the sun series written by Ryuho Okawa.
 
 You can check it out on YouTube.
 

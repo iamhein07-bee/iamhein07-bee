@@ -1,4 +1,4 @@
-ï»¿# The Simulation Hypothesis
+# The Simulation Hypothesis
 
 ![Image](/iamhein07-bee/images/clean_images/Gemini_Generated_Image_yi0ibiyi0ibiyi0i.png)
 
@@ -9,11 +9,11 @@ Figure: Matrix movie meme
 
 
 
-Â Â  Â Life is more than a computer program and algorithm because I graduated from Computer University and I am gamer start from the childhood.
+    Life is more than a computer program and algorithm because I graduated from Computer University and I am gamer start from the childhood.
 
 Do you think we are born just to obey and follow the laws of physics and laws of nature?
 
-Donâ€™t say â€˜Yesâ€™ to that question you FREAK.
+Don’t say ‘Yes’ to that question you FREAK.
 
 What is a simulation?
 
@@ -29,7 +29,7 @@ Math vs. Matter: In a simulation, things like trees, rocks, and people aren't ma
 
 
 
-The "Player" or "Programmer": If our world is a simulation, it means someoneâ€”or somethingâ€”outside of our reality created the software and is watching us.
+The "Player" or "Programmer": If our world is a simulation, it means someone—or something—outside of our reality created the software and is watching us.
 
 
 
@@ -37,7 +37,7 @@ The Argument: People like Elon Musk argue that technology is improving so fast t
 
 
 
-Where did the word â€˜simulationâ€™ came from?
+Where did the word ‘simulation’ came from?
 
 The word "Simulation" has deep roots in history, originally meaning "to pretend" or "to hide the truth."
 
@@ -71,11 +71,11 @@ The Shadow (Plato - Ancient Greece): Plato described a cave where people are cha
 
 
 
-The Dream (Hinduism/Buddhism): The concept of Maya suggests that the world we see is an illusion or a "cosmic play." Itâ€™s like a dream we are all having together. The goal is to "wake up" to the true reality.
+The Dream (Hinduism/Buddhism): The concept of Maya suggests that the world we see is an illusion or a "cosmic play." It’s like a dream we are all having together. The goal is to "wake up" to the true reality.
 
 
 
-The Evil Demon (RenÃ© Descartes): Later on, Descartes famously wondered: "What if an all-powerful, evil demon is tricking my mind into seeing and feeling a world that isn't actually there?" This is the closest ancient idea to a "Programmer."
+The Evil Demon (René Descartes): Later on, Descartes famously wondered: "What if an all-powerful, evil demon is tricking my mind into seeing and feeling a world that isn't actually there?" This is the closest ancient idea to a "Programmer."
 
 
 
@@ -114,7 +114,7 @@ This podcast video I share is about how they directed the matrix movie.
 
 
 
-Video: Astrophysicist Neil deGrasse Tysonâ€™s Star Talk podcast
+Video: Astrophysicist Neil deGrasse Tyson’s Star Talk podcast
 
 
 
@@ -132,7 +132,7 @@ Figure: Meme I found from the internet
 
 
 
-Â Â  Â Some of us believe that we are living in a simulation, because in 21st century we can see simulation in everywhere.
+    Some of us believe that we are living in a simulation, because in 21st century we can see simulation in everywhere.
 
 Back in 1970,1980 and 1990 if you ask people "Do you think we are living in a simulation."
 
@@ -165,13 +165,13 @@ My final questions are WHO MADE WHO?
 
 3. REALITY OR SIMULATION?
 
-Oh, by the way, The Simulation is too small for me.
+ 
 
 "I sense, therefore I am aware,
 
 I think, therefore I am conscious,
 
-I feel, therefore I have a soul."Â 
+I feel, therefore I have a soul." 
 
 
 

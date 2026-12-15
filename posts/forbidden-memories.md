@@ -1,4 +1,4 @@
-ï»¿# Forbidden Memories
+# Forbidden Memories
 
 ![Image](/iamhein07-bee/images/clean_images/h6lzTYTdeRNkHNnii4swoXjp1LNO8SJpMNyu7yC5Nhk.webp)
 
@@ -8,7 +8,7 @@ Figure: The Pyramids
 
 
 
-Â Â  Â What if we are not the first advanced civilization?
+    What if we are not the first advanced civilization?
 
 This video will give you an answer.
 
@@ -71,7 +71,7 @@ Sensationalism: The series can sometimes employ sensationalist tactics, such as 
 
 Overall:
 
-Â Â  Â "The Pyramid Code" is a series of documentaries that explores the mysteries surrounding the pyramids of Egypt and other ancient sites around the world.
+    "The Pyramid Code" is a series of documentaries that explores the mysteries surrounding the pyramids of Egypt and other ancient sites around the world.
 
 It delves into alternative theories about their construction, purpose, and connections to ancient civilizations, consciousness, and spirituality.
 

@@ -1,4 +1,4 @@
-ï»¿# Why April Should Be Consider As First Month Of The New Year?
+# Why April Should Be Consider As First Month Of The New Year?
 
 ![Image](/iamhein07-bee/images/clean_images/North_season.jpg)
 
@@ -14,15 +14,15 @@ Yes, it is the beginning of the spring.
 
 	There have been many calendars around the world such as the Egyptian's calendar, Mayan's calendar, Chinese's calendar, etc. calculated based upon their locations, solecism, stars and the moon, etc.
 
-Â Â  Â In Myanmar, my country, its has it own calendar calculated based upon the religion, the moon and the weather(for the harvest).
+    In Myanmar, my country, its has it own calendar calculated based upon the religion, the moon and the weather(for the harvest).
 
 Nowadays, Modern calendar - Gregorian Calendar - A.C(After Christ)2025 is used worldwide calculated based upon the son of God Jesus Christ and the earth revolving around the sun.
 
-Â Â  Â In 1582,Pope Gregory XIII changed the new year date from April 1st to January 1st.
+    In 1582,Pope Gregory XIII changed the new year date from April 1st to January 1st.
 
 Some people ignored the change and kept celebrating on April 1st.
 
-They were called â€œfools,â€ and this led to the tradition of April Foolâ€™s Day.
+They were called “fools,” and this led to the tradition of April Fool’s Day.
 
 	Imagine a world where the new year begins not in the depths of winter, but in the vibrant embrace of spring.
 
@@ -36,7 +36,7 @@ Changing the calendar system would be a massive undertaking with significant log
 
 Financial Systems:
 
-Fiscal Year Disruptions: Many businesses and governments operate on a fiscal year that aligns with the current calendar year. Changing the start of the year would necessitate adjustments to financial reporting, tax deadlines, and budgeting cycles, potentially causing confusion and logistical challenges.Â Â 
+Fiscal Year Disruptions: Many businesses and governments operate on a fiscal year that aligns with the current calendar year. Changing the start of the year would necessitate adjustments to financial reporting, tax deadlines, and budgeting cycles, potentially causing confusion and logistical challenges.  
 
 
 

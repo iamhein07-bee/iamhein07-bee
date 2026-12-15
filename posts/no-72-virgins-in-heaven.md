@@ -1,4 +1,4 @@
-ï»¿# No 72 Virgins In Heaven
+# No 72 Virgins In Heaven
 
 ![Image](/iamhein07-bee/images/clean_images/4CrxZLtJKTSjx-RRkEG0KsBQhNtYrFyWCBcyx1A3WoMLNzcZVJ90L0x9vp0SGSCQaN0QGxNikg0sbLWkdrNsaQ.webp)
 
@@ -53,7 +53,7 @@ Interpretation: These are temporary realms where one can enjoy the fruits of goo
 
 Buddhism
 
-Concept: The ultimate goal is Nirvanaâ€”the liberation from all desires and attachments.
+Concept: The ultimate goal is Nirvana—the liberation from all desires and attachments.
 
 
 
@@ -77,7 +77,7 @@ I was a Buddhism because I was born in Myanmar and if you ask a monk about heave
 
 If a good woman die and go to heaven, she can change into a masculine angel - or deity - and can get many feminine deities.
 
-I'm not exaggerating, that's what I hear all the time, and you can see all the painting concepts about heaven in the pagoda.Â 
+I'm not exaggerating, that's what I hear all the time, and you can see all the painting concepts about heaven in the pagoda. 
 
 If you look most of Christian renaissance painting about heaven that there are a lot of humans not wearing clothes and women were boobs out.
 

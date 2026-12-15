@@ -1,27 +1,27 @@
-ï»¿# AI Is A Technology Tool
+# AI Is A Technology Tool
 
 ![Image](/iamhein07-bee/images/clean_images/Top-Artificial-Intelligence(AI)-Tools-List.webp)
 
 
 
-Â Â  
+   
 
-Â Â  Â Â "Artificial intelligence is rapidly transforming our world, and at its core, it's a powerful tool reshaping how we live and work." Â Yes, it is. Peoples are freaking out of AI because of too many sci-fi movies and misinformations.
+     "Artificial intelligence is rapidly transforming our world, and at its core, it's a powerful tool reshaping how we live and work."  Yes, it is. Peoples are freaking out of AI because of too many sci-fi movies.
 AI is a technology tool which is made to assist humans to free more time and live an easier life.
 
 It is like Google but Google-2.
 
-Â Â  Â AI is already integrated into our daily routines, often without us even realizing it.
+    AI is already integrated into our daily routines, often without us even realizing it.
 
 Examples: virtual assistants (Siri, Alexa), recommendation systems (Netflix, Amazon), spam filters, facial recognition, navigation apps.
 
-Â Â  Â There are two sides of AI for this.
+    There are two sides of AI for this.
 
 Step aside the government using AI to control the global.
 
 The good side is, with AI, we start to ask questions we never ask before.
 
-For example, I asked AI to â€œShould I open or close the toilet lid.â€ğŸ˜‚
+For example, I asked AI to “Should I open or close the toilet lid.”??
 
 Or it can improve humanity, like-
 
@@ -45,7 +45,7 @@ Art and Entertainment: AI-generated art, music composition, special effects.
 
 
 
-Â Â  Â Â The bad side is peoples need to use AI to improve themselves, not as a shortcut.
+     The bad side is peoples need to use AI to improve themselves, not as a shortcut.
 
 And nearly all the peoples in the world are using Tiktok, Facebook, Reels and YouTube - my mom uses Tiktok for entrainment - to gain popularity among society and the release of dopamine between the neurons in the brain which are the emotional state of happy, smile and laugh.
 
@@ -71,7 +71,7 @@ The potential misuse of AI
 
 
 
-Â Â  Â Â In conclusion, AI can be use as an IMPROVISER or governments will use AI to control the globe.
+     In conclusion, AI can be use as an IMPROVISER or governments will use AI to control the globe.
 
 Not AI, bad people.
 
